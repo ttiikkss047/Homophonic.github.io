@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Հոմոֆոնիկ գաղտնագրում</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Հոմոֆոնիկ Գաղտնագրում</h1>
+
+        <textarea id="inputText" placeholder="Մուտքագրեք տեքստը այստեղ"></textarea>
+
+        <div class="buttons">
+            <button onclick="encryptText()">Գաղտնագրել</button>
+            <button onclick="decryptText()">Վերծանել</button>
+        </div>
+
+        <h2>Արդյունք</h2>
+        <textarea id="outputText" readonly></textarea>
+
+        <h2>Քայլ առ քայլ</h2>
+        <div id="steps"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
